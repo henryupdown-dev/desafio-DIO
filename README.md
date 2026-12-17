@@ -54,9 +54,9 @@ A comunicação entre as máquinas foi configurada por meio de uma rede isolada 
 ### 1. Configuração do Laboratório
 
 Instalação e configuração das máquinas virtuais Kali Linux e Metasploitable 2 no Oracle VirtualBox. 
-![Configuração Kali Linux](images/Kali_REDE_Host_Only.png)
+![Configuração Kali Linux](images/kali_Metasploidtable_2.png)
 
-![Configuração Metasploitable](images/Metasploitalbe2_REDE_Host_Only.png)
+
 
 ### Evidências da Configuração de Rede
 
