@@ -109,7 +109,7 @@ As capturas de tela demonstram as configurações de rede de ambas as máquinas 
 
 **Evidências:**
 
-![Configuração de rede do Kali Linux](imagens/Kali_REDE_Host_Only.png)
+![Configuração de rede do Kali Linux](images/Kali_REDE_Host_Only.png)
 
 ![Configuração de rede do Metasploitable](imagens/Metasploitalbe2_REDE_Host_Only.png)
 
