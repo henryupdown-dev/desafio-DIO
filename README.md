@@ -133,6 +133,12 @@ Todas as atividades foram realizadas em ambiente virtual controlado, com finalid
 
 As ferramentas e técnicas apresentadas neste projeto devem ser utilizadas somente em sistemas próprios ou mediante autorização expressa para testes de segurança.
 
+**Observação sobre os arquivos de credenciais**
+
+Os arquivos de usuários e senhas presentes neste repositório foram gerados artificialmente para fins exclusivamente didáticos, durante os exercícios práticos de auditoria e testes de autenticação com a ferramenta Medusa.
+
+Nenhuma credencial real ou de terceiros foi utilizada. Todas as atividades foram realizadas em ambiente virtual controlado.
+
 ## Autor
 
 **Rafael Henrique Nogueira Alves**
